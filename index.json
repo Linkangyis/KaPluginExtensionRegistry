@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "id": "kaplugin.coreldraw",
+      "version": "1.0.0",
+      "name": "CorelDRAW Exporter",
+      "description": "将纯切割路径离线转换为兼容 CDRX。支持多板材生产包和单板刀线。",
+      "publisher": "KaPlugin",
+      "license": "AGPL-3.0-or-later",
+      "categories": [
+        "exporters"
+      ],
+      "url": "packages/kaplugin.coreldraw.kaext",
+      "sha256": "235caff6730540126614ee0d05ca0d010526bfcc729cee348c182fc96059b290",
+      "signer": "5b66eeb8e0d9d74842c85dd12bf141a3da992fc67615e28bc66bf12d445c7339"
+    }
+  ]
+}
