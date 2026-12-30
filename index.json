@@ -11,9 +11,9 @@
       "categories": [
         "exporters"
       ],
-      "url": "packages/kaplugin.coreldraw.kaext",
-      "sha256": "235caff6730540126614ee0d05ca0d010526bfcc729cee348c182fc96059b290",
-      "signer": "5b66eeb8e0d9d74842c85dd12bf141a3da992fc67615e28bc66bf12d445c7339"
+      "url": "https://github.com/Linkangyis/KaPluginCorelDRAW/releases/download/v1.0.0/kaplugin.coreldraw.kaext",
+      "sha256": "543e677b818fb2291d7d08f12a4286826183c808ae0c1817453e6861fad29e17",
+      "signer": "121d9caa6b0fc1ea1c8376e5dbd575f4b0278486f16c1fd17a6e900a99acfc75"
     }
   ]
 }

@@ -1,5 +1,29 @@
-# KaPlugin 扩展目录 · 本地验收
+# KaPlugin Extension Registry
 
-在该目录执行 `node serve.mjs`，再在扩展中心 **设置** 中填入 `http://127.0.0.1:47638/index.json`，保存后点 **浏览 → 刷新**。本地测试端点只监听回环地址。也可以直接选择 packages 内的离线包。
+[KaPlugin Editor](https://github.com/Linkangyis/KaPlugin) 的公开扩展目录，供 **扩展中心 → 浏览** 使用。这里只存放目录数据和维护脚本。扩展程序、对应源码和授权说明由各自的仓库发布。
 
-每条记录声明 ID、版本、分类、来源、授权、包的 SHA-256 和 Ed25519 公钥指纹。更新前检查签名、下载摘要及权限变化。第三方可独立托管 HTTPS 目录。公网发布时将下载地址换为对应独立仓库的 Release 附件地址，使用生产签名密钥重新签名。当前目录只用于本地，未上传。
+## 添加目录
+
+KaPlugin Editor v0.2.0 已预设此地址。首次使用请按 **Ctrl+Shift+X → 浏览 → 刷新**。若修改过扩展源，进入 **设置 → 扩展源**，将下列地址单独填入一行，点 **应用** 后再刷新。
+
+```text
+https://raw.githubusercontent.com/Linkangyis/KaPluginExtensionRegistry/main/index.json
+```
+
+## 扩展清单
+
+| 扩展 | 版本 | 用途 | 许可证 |
+| --- | --- | --- | --- |
+| [CorelDRAW Exporter](https://github.com/Linkangyis/KaPluginCorelDRAW) | [1.0.0](https://github.com/Linkangyis/KaPluginCorelDRAW/releases/tag/v1.0.0) | Windows x64 单板与多板材 CDRX 兼容刀线 | [AGPL-3.0-or-later](https://github.com/Linkangyis/KaPluginCorelDRAW/blob/v1.0.0/LICENSE) |
+
+**离线安装**　从扩展发布页下载 `.kaext` 和同名校验文件。在扩展中心选择 **从文件安装**。确认发布者、文件摘要与请求权限后再授权。原生扩展将以当前 Windows 用户权限运行。
+
+**公钥指纹**　CorelDRAW Exporter 的 Ed25519 公钥 SHA-256 为 `121d9caa6b0fc1ea1c8376e5dbd575f4b0278486f16c1fd17a6e900a99acfc75`。请与[发布者说明](https://github.com/Linkangyis/KaPluginCorelDRAW/tree/v1.0.0)独立核对。每版文件摘要见 [index.json](index.json)。
+
+## 维护目录
+
+每条记录包含 ID、版本、名称、发布者、分类、用途、许可证、固定版本附件地址、`sha256` 和 `signer`。先发布签名包与源码，再更新索引。请勿提交私钥、未签名原生程序或临时下载地址。详见[签名和权限约定](https://github.com/Linkangyis/KaPlugin/blob/main/docs/extensions/distribution.md)。
+
+本地调试时，将已下载的 `kaplugin.coreldraw.kaext` 放入 `packages/`，在此目录运行 `node serve.mjs`，并使用 `http://127.0.0.1:47638/index.json`。本地服务仅向回环地址提供清单中列出的文件，不会更改公开目录。
+
+目录自有元数据、脚本及文档使用 [MIT](LICENSE)。收录的扩展各自适用其发布者声明的许可。
