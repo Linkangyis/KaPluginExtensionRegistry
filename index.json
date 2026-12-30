@@ -14,6 +14,20 @@
       "url": "https://github.com/Linkangyis/KaPluginCorelDRAW/releases/download/v1.0.0/kaplugin.coreldraw.kaext",
       "sha256": "543e677b818fb2291d7d08f12a4286826183c808ae0c1817453e6861fad29e17",
       "signer": "121d9caa6b0fc1ea1c8376e5dbd575f4b0278486f16c1fd17a6e900a99acfc75"
+    },
+    {
+      "id": "kaplugin.cmyk",
+      "version": "1.0.0",
+      "name": "CMYK 印刷导出",
+      "description": "保留原 RGB，按板材增加双面 CMYK PDF 与逐板 TIFF。内置 FOGRA39L Coated，支持印厂 ICC。需要编辑器 v0.2.1 或兼容新版。",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "categories": [
+        "exporters"
+      ],
+      "url": "https://github.com/Linkangyis/KaPluginCMYK/releases/download/v1.0.0/kaplugin.cmyk.kaext",
+      "sha256": "c4ac1437e57a38036ab15186e7a30f37a1ebcc97dd0f828ec043c2275e98b750",
+      "signer": "454986e84e197466751b893811adad0627d73e8a25ca5ab99c4e86db69135dda"
     }
   ]
 }

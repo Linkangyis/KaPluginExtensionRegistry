@@ -14,16 +14,21 @@ https://raw.githubusercontent.com/Linkangyis/KaPluginExtensionRegistry/main/inde
 
 | 扩展 | 版本 | 用途 | 许可证 |
 | --- | --- | --- | --- |
+| [CMYK 印刷导出](https://github.com/Linkangyis/KaPluginCMYK) | [1.0.0](https://github.com/Linkangyis/KaPluginCMYK/releases/tag/v1.0.0) | 保留 RGB 并按板材附加双面 CMYK PDF 和 TIFF，内置 ICC 可替换 | [MIT](https://github.com/Linkangyis/KaPluginCMYK/blob/v1.0.0/LICENSE) · [配置条款](https://github.com/Linkangyis/KaPluginCMYK/blob/v1.0.0/profiles/NOTICE.txt) |
 | [CorelDRAW Exporter](https://github.com/Linkangyis/KaPluginCorelDRAW) | [1.0.0](https://github.com/Linkangyis/KaPluginCorelDRAW/releases/tag/v1.0.0) | Windows x64 单板与多板材 CDRX 兼容刀线 | [AGPL-3.0-or-later](https://github.com/Linkangyis/KaPluginCorelDRAW/blob/v1.0.0/LICENSE) |
+
+**兼容版本**　CMYK 印刷导出需要 [KaPlugin Editor v0.2.1](https://github.com/Linkangyis/KaPlugin/releases/tag/v0.2.1) 或支持 EXT 1.2 的兼容版本。[ICC 设置与取件说明](https://github.com/Linkangyis/KaPlugin/blob/v0.2.1/docs/cmyk-export.md)。CorelDRAW Exporter 可用于 v0.2.0 和 v0.2.1。两款可以同时启用。
 
 **离线安装**　从扩展发布页下载 `.kaext` 和同名校验文件。在扩展中心选择 **从文件安装**。确认发布者、文件摘要与请求权限后再授权。原生扩展将以当前 Windows 用户权限运行。
 
-**公钥指纹**　CorelDRAW Exporter 的 Ed25519 公钥 SHA-256 为 `121d9caa6b0fc1ea1c8376e5dbd575f4b0278486f16c1fd17a6e900a99acfc75`。请与[发布者说明](https://github.com/Linkangyis/KaPluginCorelDRAW/tree/v1.0.0)独立核对。每版文件摘要见 [index.json](index.json)。
+**公钥指纹**　CMYK 印刷导出的 Ed25519 公钥 SHA-256 为 `454986e84e197466751b893811adad0627d73e8a25ca5ab99c4e86db69135dda`，见[独立发布说明](https://github.com/Linkangyis/KaPluginCMYK/releases/tag/v1.0.0)。
+
+CorelDRAW Exporter 的 Ed25519 公钥 SHA-256 为 `121d9caa6b0fc1ea1c8376e5dbd575f4b0278486f16c1fd17a6e900a99acfc75`。请与[发布者说明](https://github.com/Linkangyis/KaPluginCorelDRAW/tree/v1.0.0)独立核对。每版文件摘要见 [index.json](index.json)。
 
 ## 维护目录
 
 每条记录包含 ID、版本、名称、发布者、分类、用途、许可证、固定版本附件地址、`sha256` 和 `signer`。先发布签名包与源码，再更新索引。请勿提交私钥、未签名原生程序或临时下载地址。详见[签名和权限约定](https://github.com/Linkangyis/KaPlugin/blob/main/docs/extensions/distribution.md)。
 
-本地调试时，将已下载的 `kaplugin.coreldraw.kaext` 放入 `packages/`，在此目录运行 `node serve.mjs`，并使用 `http://127.0.0.1:47638/index.json`。本地服务仅向回环地址提供清单中列出的文件，不会更改公开目录。
+本地调试时，将已下载的 `kaplugin.coreldraw.kaext` 和 `kaplugin.cmyk.kaext` 放入 `packages/`，在此目录运行 `node serve.mjs`，并使用 `http://127.0.0.1:47638/index.json`。本地服务仅向回环地址提供清单中列出的文件，不会更改公开目录。
 
 目录自有元数据、脚本及文档使用 [MIT](LICENSE)。收录的扩展各自适用其发布者声明的许可。
