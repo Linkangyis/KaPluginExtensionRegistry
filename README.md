@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/Linkangyis/KaPluginExtensionRegistry/main/inde
 | [CMYK 印刷导出](https://github.com/Linkangyis/KaPluginCMYK) | [1.1.0](https://github.com/Linkangyis/KaPluginCMYK/releases/tag/v1.1.0) | 保留 RGB 并按板材附加双面 CMYK PDF 和 TIFF，内置 ICC 可替换 | [MIT](https://github.com/Linkangyis/KaPluginCMYK/blob/v1.1.0/LICENSE) · [配置条款](https://github.com/Linkangyis/KaPluginCMYK/blob/v1.1.0/profiles/NOTICE.txt) |
 | [CorelDRAW Exporter](https://github.com/Linkangyis/KaPluginCorelDRAW) | [1.1.0](https://github.com/Linkangyis/KaPluginCorelDRAW/releases/tag/v1.1.0) | 独立转换与校验，单板和生产包 CDRX 兼容刀线，无 EXE | [AGPL-3.0-or-later](https://github.com/Linkangyis/KaPluginCorelDRAW/blob/v1.1.0/LICENSE) |
 
-**兼容版本**　两款扩展的 v1.1.0 都需要 [KaPlugin Editor v0.2.1](https://github.com/Linkangyis/KaPlugin/releases/tag/v0.2.1) 或支持 EXT 1.3 的兼容版本。[ICC 设置与取件说明](https://github.com/Linkangyis/KaPlugin/blob/v0.2.1/docs/cmyk-export.md)。旧构建 d7075cb 请重下新版。仍使用 v0.2.0 时可安装 [CorelDRAW Exporter v1.0.0](https://github.com/Linkangyis/KaPluginCorelDRAW/releases/tag/v1.0.0)。两款可以同时启用。
+**兼容版本**　两款扩展的 v1.1.0 都需要 [KaPlugin Editor v0.2.1](https://github.com/Linkangyis/KaPlugin/releases/tag/v0.2.1) 或支持 EXT 1.3 的兼容版本。[ICC 设置与取件说明](https://github.com/Linkangyis/KaPlugin/blob/main/docs/cmyk-export.md)。仍使用 v0.2.0 时可安装 [CorelDRAW Exporter v1.0.0](https://github.com/Linkangyis/KaPluginCorelDRAW/releases/tag/v1.0.0)。两款可以同时启用。
 
 **离线安装**　从扩展发布页下载 `.kaext` 和同名校验文件。在扩展中心选择 **从文件安装**。确认发布者、文件摘要与请求权限后再授权。扩展脚本会在应用内直接执行，只安装可信来源的扩展。
 
