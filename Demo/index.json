@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "id": "examples.board",
+      "name": "参数化底板",
+      "version": "1.0.0",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "按毫米生成可编辑的矩形底板。可在设置中调整宽度，板件和配方会随工程保存。",
+      "sha256": "309e3eaf7a8351121ca57922e677e9248fd8b0b417fc1c966e06371fa5d16101",
+      "categories": [
+        "commands"
+      ],
+      "url": "examples.board.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    },
+    {
+      "id": "examples.check",
+      "name": "最小板厚检查",
+      "version": "1.0.0",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "检查薄于 2 mm 的板件。可在功能页将它设为当前工程的必检项。",
+      "sha256": "2799284c45409e3dcd066bb82346a783c282e58be066fbf6d7c74f4a55e56ea5",
+      "categories": [
+        "validators"
+      ],
+      "url": "examples.check.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    },
+    {
+      "id": "examples.draw",
+      "name": "二维网格绘制",
+      "version": "1.0.0",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "在二维刀模中拖动绘制矩形，自动对齐毫米网格。按 Esc 退出。",
+      "sha256": "b13a7026b163028895074feef3cca4ae2bf71ca64be0e4bf7b73bcbbe5ff1b22",
+      "categories": [
+        "views"
+      ],
+      "url": "examples.draw.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    },
+    {
+      "id": "examples.fieldguide",
+      "name": "纸构手册 · 复古拼装说明书",
+      "version": "1.0.0",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "米白纸面、双色分章和可点击页签。按工程生成成品图、模块清单、插接定位与分步图解。",
+      "sha256": "b5538a1b6645da6f086dded9b22e7b7ab0abb710c5f5d608f894f037739f314b",
+      "categories": [
+        "tutorialTemplates"
+      ],
+      "url": "examples.fieldguide.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    },
+    {
+      "id": "examples.mcp",
+      "name": "AI 板件统计",
+      "version": "1.0.0",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "统计当前工程的板件总数，支持按最小厚度筛选。AI 可调用此工具读取统计结果。",
+      "sha256": "a1a5b45f118457877fe950cd6be65cb8f1478fbd857a146d78bd867d3cfc0486",
+      "categories": [
+        "commands"
+      ],
+      "url": "examples.mcp.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    },
+    {
+      "id": "examples.measure",
+      "name": "三维测距",
+      "version": "1.0.0",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "在三维装配中依次点取两个表面位置，查看毫米距离。按 Esc 退出。",
+      "sha256": "9ac11480453d25c46b35c2b878187d48307957cccee266299e60eb0cfa023637",
+      "categories": [
+        "views"
+      ],
+      "url": "examples.measure.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    },
+    {
+      "id": "examples.menu",
+      "name": "菜单与工具窗",
+      "version": "1.0.1",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "打开独立工具窗，通过消息通道更新状态栏。",
+      "sha256": "b998d110d1d74b3aac6992319ee4681805ab609bfbaa18dd28930ebd613fda30",
+      "categories": [
+        "views"
+      ],
+      "url": "examples.menu.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    },
+    {
+      "id": "examples.projection",
+      "name": "插接助手 · 五舌练习",
+      "version": "1.0.0",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "description": "使用原生截面引擎计算孔槽，提供试插间隙、定位、预览标注和可撤销的批量开孔。",
+      "sha256": "4565129878dcef8ee1a6a4edea0c4f0b30bcb41a6e8d328862e051cff6226dfa",
+      "categories": [
+        "commands"
+      ],
+      "url": "examples.projection.kaext",
+      "signer": "b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0"
+    }
+  ]
+}

@@ -28,6 +28,21 @@
       "url": "https://github.com/Linkangyis/KaPluginCMYK/releases/download/v1.1.0/kaplugin.cmyk.kaext",
       "sha256": "3443727a2aa325d7c8827e19f81fd216d990ecc36305070c115ce92909b98bfa",
       "signer": "454986e84e197466751b893811adad0627d73e8a25ca5ab99c4e86db69135dda"
+    },
+    {
+      "id": "kaplugin.studio",
+      "version": "1.0.0",
+      "name": "高清渲染",
+      "publisher": "KaPlugin",
+      "license": "MIT",
+      "categories": [
+        "exporters",
+        "views"
+      ],
+      "description": "Windows x64 多线程光线追踪。导出菜单提供逐带渲染预览、取消和 PNG / JPEG / WebP 另存为。随包 EXE 需 native.run 权限，需要 KaPlugin Editor v0.2.3 和 EXT 1.4。",
+      "url": "https://github.com/Linkangyis/KaPluginStudio/releases/download/v1.0.0/kaplugin.studio.kaext",
+      "sha256": "3af141ceedafeaff44170f40d223f8c49ac5cd5d764333e014dc6b0d4b59cd6f",
+      "signer": "84415eeb9169dbb4f5ad041262ab9b262d3ac84b468477f61080b7f517c8e90c"
     }
   ]
 }
