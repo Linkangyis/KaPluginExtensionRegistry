@@ -3,35 +3,43 @@
   "extensions": [
     {
       "id": "kaplugin.coreldraw",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "name": "CorelDRAW Exporter",
-      "description": "独立的刀线导出范例。在插件内把 SVG 刀线转换成 CDRX 兼容文件并核对数据，无需外部 EXE。需要 EXT 1.3。",
+      "description": "按板号生成 CorelDRAW 兼容的 CDRX 刀线。支持单板导出与生产包，转换和格式校验均在插件内完成。 适用 Editor 0.3.x / EXT 2.0。",
       "publisher": "KaPlugin",
       "license": "AGPL-3.0-or-later",
       "categories": [
         "exporters"
       ],
-      "url": "https://github.com/Linkangyis/KaPluginCorelDRAW/releases/download/v1.1.0/kaplugin.coreldraw.kaext",
-      "sha256": "af9cbf681953a07546e6bcef8dd40c91d6d43166c53918f1b47e341ad3fffecf",
-      "signer": "121d9caa6b0fc1ea1c8376e5dbd575f4b0278486f16c1fd17a6e900a99acfc75"
+      "url": "https://github.com/Linkangyis/KaPluginCorelDRAW/releases/download/v2.0.0/kaplugin.coreldraw.kaext",
+      "sha256": "003aa057af3e5e219b2c097c67d866dd9f33f86a7149a48cb67142f6658390e9",
+      "signer": "121d9caa6b0fc1ea1c8376e5dbd575f4b0278486f16c1fd17a6e900a99acfc75",
+      "engines": {
+        "kaplugin": "^0.3.0",
+        "api": "^2.0.0"
+      }
     },
     {
       "id": "kaplugin.cmyk",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "name": "CMYK 印刷导出",
-      "description": "独立印刷扩展范例。使用自带的 LittleCMS 和 ICC 分色，按板材生成双面 CMYK PDF、TIFF，保留 RGB。需要 EXT 1.3。",
+      "description": "为选定板材和板号追加正反面 CMYK PDF 和 TIFF，保留 RGB 原稿。支持内置配置及印厂 ICC。 适用 Editor 0.3.x / EXT 2.0。",
       "publisher": "KaPlugin",
       "license": "MIT",
       "categories": [
         "exporters"
       ],
-      "url": "https://github.com/Linkangyis/KaPluginCMYK/releases/download/v1.1.0/kaplugin.cmyk.kaext",
-      "sha256": "3443727a2aa325d7c8827e19f81fd216d990ecc36305070c115ce92909b98bfa",
-      "signer": "454986e84e197466751b893811adad0627d73e8a25ca5ab99c4e86db69135dda"
+      "url": "https://github.com/Linkangyis/KaPluginCMYK/releases/download/v2.0.0/kaplugin.cmyk.kaext",
+      "sha256": "0e6258fe9e6b94dbe422203ec2c6fcbc9c0f8082c906eebec8455dd2aa36ae36",
+      "signer": "454986e84e197466751b893811adad0627d73e8a25ca5ab99c4e86db69135dda",
+      "engines": {
+        "kaplugin": "^0.3.0",
+        "api": "^2.0.0"
+      }
     },
     {
       "id": "kaplugin.studio",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "name": "高清渲染",
       "publisher": "KaPlugin",
       "license": "MIT",
@@ -39,10 +47,14 @@
         "exporters",
         "views"
       ],
-      "description": "Windows x64 多线程光线追踪。导出菜单提供逐带渲染预览、取消和 PNG / JPEG / WebP 另存为。随包 EXE 需 native.run 权限，需要 KaPlugin Editor v0.2.3 和 EXT 1.4。",
-      "url": "https://github.com/Linkangyis/KaPluginStudio/releases/download/v1.0.0/kaplugin.studio.kaext",
-      "sha256": "3af141ceedafeaff44170f40d223f8c49ac5cd5d764333e014dc6b0d4b59cd6f",
-      "signer": "84415eeb9169dbb4f5ad041262ab9b262d3ac84b468477f61080b7f517c8e90c"
+      "description": "Windows x64 本机 CPU 多线程高清渲染。支持逐带预览和原图保存，随包 EXE 需要 native.run 权限。 适用 Editor 0.3.x / EXT 2.0。",
+      "url": "https://github.com/Linkangyis/KaPluginStudio/releases/download/v2.0.0/kaplugin.studio.kaext",
+      "sha256": "6b816b893e27ccd037948c952b0eda71775c61059f06367bfa19f2e30b21704a",
+      "signer": "84415eeb9169dbb4f5ad041262ab9b262d3ac84b468477f61080b7f517c8e90c",
+      "engines": {
+        "kaplugin": "^0.3.0",
+        "api": "^2.0.0"
+      }
     }
   ]
 }

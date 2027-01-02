@@ -1,32 +1,30 @@
-# 官方演示插件 · 开发者专用源
+# 官方演示插件
 
-这里是供开发者拉取 KaPlugin 官方演示插件的独立目录。包含 **8 个已编译、已签名的 .kaext 文件**。可在编辑器中试用，再对照源码实现自己的扩展。日常使用的[正式插件目录](../README.md)不会自动加入这些示例。
+本目录用于开发者拉取 KaPlugin 的官方演示插件。八个示例均为 **v2.0.0**，面向 **Editor 0.3.x / EXT 2.0**。演示源与[正式扩展目录](../README.md)分开，便于按需安装。
 
-[SDK 快速入门](https://github.com/Linkangyis/KaPlugin/blob/v0.2.3/sdk/README.md) · [完整代码](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions) · [查看索引](index.json)
+[SDK 快速入门](https://github.com/Linkangyis/KaPlugin/blob/v0.3.0/sdk/README.md) · [完整源码](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions) · [清单与摘要](index.json) · [EXT 2.0 迁移](https://github.com/Linkangyis/KaPlugin/blob/v0.3.0/docs/extensions/execution.md)
 
-## 添加到扩展中心
+## 添加演示源
 
-1. 在 [KaPlugin Editor v0.2.3](https://github.com/Linkangyis/KaPlugin/releases/tag/v0.2.3) 按 **Ctrl+Shift+X**，打开 **设置 → 扩展源**。
-2. 保留已有地址，另起一行粘贴下面的地址。点 **应用**，再切到 **浏览 → 刷新**。
-3. 搜索 `examples.`，选择需要的示例，核对发布者、指纹和权限后安装。也可直接下载下表中的文件，通过 **从文件安装** 离线使用。
+在 [KaPlugin Editor v0.3.0](https://github.com/Linkangyis/KaPlugin/releases/tag/v0.3.0) 按 **Ctrl+Shift+X → 设置 → 扩展源**。保留已有源，另起一行粘贴下面的地址。点击 **应用 → 浏览 → 刷新**，搜索 `examples.`。也可以从表中下载签名包，选择 **从文件安装**。
 
 ```text
 https://raw.githubusercontent.com/Linkangyis/KaPluginExtensionRegistry/main/Demo/index.json
 ```
 
-## 示例和源码
+## 按功能选示例
 
-| 安装包 | 版本 | 演示内容 | 代码 |
-| --- | --- | --- | --- |
-| [参数化底板](examples.board.kaext) | 1.0.0 | 按毫米生成可编辑的矩形底板。可在设置中调整宽度，板件和配方会随工程保存。 | [examples.board](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/board) |
-| [最小板厚检查](examples.check.kaext) | 1.0.0 | 检查薄于 2 mm 的板件。可在功能页将它设为当前工程的必检项。 | [examples.check](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/check) |
-| [二维网格绘制](examples.draw.kaext) | 1.0.0 | 在二维刀模中拖动绘制矩形，自动对齐毫米网格。按 Esc 退出。 | [examples.draw](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/draw) |
-| [纸构手册 · 复古拼装说明书](examples.fieldguide.kaext) | 1.0.0 | 米白纸面、双色分章和可点击页签。按工程生成成品图、模块清单、插接定位与分步图解。 | [examples.fieldguide](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/fieldguide) |
-| [AI 板件统计](examples.mcp.kaext) | 1.0.0 | 统计当前工程的板件总数，支持按最小厚度筛选。AI 可调用此工具读取统计结果。 | [examples.mcp](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/mcp) |
-| [三维测距](examples.measure.kaext) | 1.0.0 | 在三维装配中依次点取两个表面位置，查看毫米距离。按 Esc 退出。 | [examples.measure](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/measure) |
-| [菜单与工具窗](examples.menu.kaext) | 1.0.1 | 打开独立工具窗，通过消息通道更新状态栏。 | [examples.menu](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/menu) |
-| [插接助手 · 五舌练习](examples.projection.kaext) | 1.0.0 | 使用原生截面引擎计算孔槽，提供试插间隙、定位、预览标注和可撤销的批量开孔。 | [examples.projection](https://github.com/Linkangyis/KaPlugin/tree/v0.2.3/examples/extensions/projection) |
+| 签名安装包 | 建议先试的操作 | 源码 |
+| --- | --- | --- |
+| [参数化底板](examples.board.kaext) | 创建底板，调整宽度再重新生成，观察撤销与工程配方 | [board](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/board) |
+| [最小板厚检查](examples.check.kaext) | 检查小于 2 mm 的板件，选板补印后查看 `extensions/examples.check/inventory/parts.txt` | [check](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/check) |
+| [二维网格绘制](examples.draw.kaext) | 在刀模中拖出矩形并观察毫米网格吸附 | [draw](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/draw) |
+| [纸构手册](examples.fieldguide.kaext) | 选择 180 × 180 mm 方形纸，预览封面、模块与步骤，切换配色 | [fieldguide](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/fieldguide) |
+| [AI 板件统计](examples.mcp.kaext) | 通过 MCP 查询当前工程的板件总数，再按最小厚度筛选 | [mcp](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/mcp) |
+| [三维测距](examples.measure.kaext) | 连续点选两个表面位置，查看毫米距离 | [measure](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/measure) |
+| [菜单与工具窗](examples.menu.kaext) | 从嵌套菜单打开窗口，通过消息更新状态栏 | [menu](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/menu) |
+| [五舌投影](examples.projection.kaext) | 试调间隙，看三维标注如何对应刀模，再批量开孔 | [projection](https://github.com/Linkangyis/KaPlugin/tree/v0.3.0/examples/extensions/projection) |
 
-每个包的 SHA-256 和发布者指纹记录在 [index.json](index.json)。该索引的下载地址相对于索引自身解析。演示包的 Ed25519 公钥指纹为 `b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0`。[编辑器仓库中的核对信息](https://github.com/Linkangyis/KaPlugin/blob/v0.2.3/sdk/README.md#获取八个官方演示插件)。
+安装前核对权限与发布者。示例签名公钥的 SHA-256 指纹为 `b13fabd1531bce989d67385484a35934374fc8f49d7832ef9b97f6706299b5d0`。各安装包的 SHA-256 见 [index.json](index.json)。可在[编辑器 SDK 文档](https://github.com/Linkangyis/KaPlugin/blob/v0.3.0/sdk/README.md#获取八个官方演示插件)交叉核对发布者。
 
-这些示例和文档的自有代码采用 [MIT](../LICENSE)。制作自己的版本时请替换清单 ID 和发布者，使用自己的签名密钥。
+使用 v0.2.3 编辑器时请改用[历史示例](https://github.com/Linkangyis/KaPluginExtensionRegistry/tree/602dcf80241fdf116cd860364d596be33f4fb4fc/Demo)。示例和文档自有代码采用 [MIT](../LICENSE)。发布自己的版本前请更换 ID、发布者与签名密钥。
